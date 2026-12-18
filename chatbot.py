@@ -16,7 +16,7 @@ def predict(message, history):
     messages.append({"role": "user", "content": message})
     reply = {"role": "assistant", "content": ""}
     for chunk in client.chat.completions.create(
-        model="deepseek-v4-flash-ga-260731",
+        model="deepseek-v4-1-flash-261214",
         messages=messages,
         stream=True,          # 打开流式输出
     ):
